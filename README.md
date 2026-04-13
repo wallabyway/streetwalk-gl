@@ -3,7 +3,9 @@
 First-person walking camera for [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/).
 Walk through any map with WASD + mouse-look, including above-horizon pitch.
 
-![Image](https://github.com/user-attachments/assets/b82d5269-55db-483b-872f-c246beb8ad68)
+![Image](https://github.com/user-attachments/assets/fa6184df-b2d0-4a0a-bfb7-90be54cfc394)
+
+https://github.com/user-attachments/assets/6a7db282-a54f-4379-b6e6-0adc4ac0f278
 
 **[Live Demo](https://wallabyway.github.io/streetwalk-gl/)**
 
